@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Collaborative Code Editor Live Diff Flow",
+  "category": "saas-product-demo",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "An engineer's hands typing steadily on a low-profile anodized mechanical keyboard in front of an ultrawide display running a split-pane code editor with syntax-highlighted source code and live green test indicators.",
+  "action": "The engineer types a concise refactor in the left pane; within two seconds, a remote collaborator cursor highlights a matching block in the right pane, an automated test runner drawer slides up at the bottom, and every test badge flips smoothly from amber to emerald green.",
+  "environment": "Evening engineering loft with a walnut desk, warm brass task lamp casting an angled pool of light over a linen notebook, subtle acoustic felt wall panels, and blurred city lights outside a rain-speckled window.",
+  "camera": {
+    "movement": "tracking-right",
+    "shot_size": "medium",
+    "angle": "over-the-shoulder",
+    "lens_mm": 35,
+    "depth_of_field": "shallow",
+    "stabilization": "gimbal-smooth"
+  },
+  "lighting": "Warm 3200K directional desk lamp grazing the keycaps and hands, contrasted against cool 6000K monitor glow illuminating the foreground edge of the desk; deep controlled shadows in the background.",
+  "color_palette": [
+    "charcoal graphite (#18181B)",
+    "emerald pass green (#10B981)",
+    "warm amber desk glow (#F59E0B)",
+    "cool cobalt accent (#3B82F6)"
+  ],
+  "style": "Authentic developer documentary commercial with natural skin texture, crisp monitor clarity, shallow cinema lens bokeh, and grounded tactile pacing.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "crisp dampened mechanical keystrokes from 0.4s to 3.8s",
+      "decisive Enter key press at 4.1s",
+      "soft muted ping as automated test suite passes at 6.2s"
+    ],
+    "ambience": "Subtle late-evening indoor quiet with distant muffled city rain outside the glass.",
+    "music": "Low-key ambient synth arpeggio at 92 BPM mixed softly beneath keystrokes."
+  },
+  "negative_constraints": [
+    "nonsensical warped fingers",
+    "unreadable melted code lines",
+    "flickering screen refresh bands",
+    "branded laptop stickers",
+    "over-saturated neon cyberpunk tint"
+  ],
+  "notes": "Designed for developer-tools launch videos and changelog announcements emphasizing real-time collaboration and fast CI feedback.",
+  "tags": [
+    "devtools",
+    "coding",
+    "collaboration",
+    "engineering",
+    "workspace"
+  ]
+}

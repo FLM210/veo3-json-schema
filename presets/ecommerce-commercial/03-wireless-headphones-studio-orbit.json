@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Matte Over-Ear Wireless Headphones Studio Orbit",
+  "category": "ecommerce-commercial",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "A pair of sculptural matte-charcoal over-ear wireless headphones with brushed titanium yokes, perforated memory-foam lambskin ear cushions, and a subtle knurled volume wheel, displayed upright on a dark anodized pedestal.",
+  "action": "The camera executes a seamless precision arc around the headphones while a fine vertical ribbon of cool silver studio light sweeps steadily across the brushed metal hinges, revealing micro-textures in the leather stitching and matte polymer shell.",
+  "environment": "Architectural dark-graphite commercial studio with a subtly reflective black basalt floor plane and atmospheric soft haze catching a faint backlight silhouette.",
+  "camera": {
+    "movement": "orbit-right",
+    "shot_size": "medium-close-up",
+    "angle": "low-angle",
+    "lens_mm": 75,
+    "depth_of_field": "medium",
+    "stabilization": "slider-motorized"
+  },
+  "lighting": "Controlled moving soft strip-box overhead creating a sweeping specular highlight across the titanium headband, supported by a subtle cool rim light at 6200K separating the dark silhouette from the charcoal backdrop.",
+  "color_palette": [
+    "matte obsidian (#121316)",
+    "brushed titanium (#94A3B8)",
+    "cool studio ice (#E2E8F0)",
+    "subtle warm copper LED accent (#EA580C)"
+  ],
+  "style": "Flagship consumer audio industrial-design commercial, motion-control robot precision, impeccable surface micro-detail, zero CGI plastic sheen.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "deep acoustic noise-cancellation vacuum hush at 1.4s",
+      "subtle metallic resonance sweep tracking the light pass from 2.2s to 6.5s"
+    ],
+    "ambience": "Ultra-clean anechoic studio silence transitioning to warm spatial depth.",
+    "music": "Deep refined sub-bass groove with crisp hi-hat ticks and wide stereo synth pad at 98 BPM."
+  },
+  "negative_constraints": [
+    "asymmetric or warped earcups",
+    "recognizable consumer electronics logos",
+    "flickering specular banding",
+    "dusty smeared background gradients",
+    "floating disconnected cables"
+  ],
+  "notes": "Works as a hero PDP video loop or flagship hardware launch ad; the low-angle orbit conveys industrial durability and acoustic precision.",
+  "tags": [
+    "headphones",
+    "audio-gear",
+    "industrial-design",
+    "studio-orbit",
+    "hardware"
+  ]
+}

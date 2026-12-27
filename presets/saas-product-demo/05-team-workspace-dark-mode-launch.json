@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Team Workspace Dark Mode Toggle Transition",
+  "category": "saas-product-demo",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 4,
+  "subject": "A sleek open aluminum laptop centered on a minimalist charcoal studio plinth, displaying a bright minimalist project kanban board with neat columns and pastel priority pills.",
+  "action": "At the 1.2-second mark, a smooth radial dark-mode transition sweeps diagonally across the laptop screen from top-right to bottom-left, transforming the bright workspace into a refined obsidian dark theme while the surrounding studio lighting simultaneously dims to match.",
+  "environment": "Seamless matte slate studio sweep with zero clutter, emphasizing the sculptural silhouette of the laptop chassis and the luminous screen transformation.",
+  "camera": {
+    "movement": "slow-pull-out",
+    "shot_size": "medium",
+    "angle": "eye-level",
+    "lens_mm": 85,
+    "depth_of_field": "medium",
+    "stabilization": "slider-motorized"
+  },
+  "lighting": "Starts in crisp neutral 5500K high-key studio lighting, then smoothly cross-fades at 1.2s into dramatic rim-lit low-key lighting where a fine cool rim highlights the aluminum lid edge.",
+  "color_palette": [
+    "porcelain white (#F8FAFC)",
+    "deep obsidian (#09090B)",
+    "violet accent (#8B5CF6)",
+    "brushed silver (#CBD5E1)"
+  ],
+  "style": "Iconic flagship hardware-and-software reveal spot, razor-sharp edges, immaculate color timing, crisp editorial rhythm ideal for a 4-second bumper or feature teaser.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "crisp toggle switch snap at 1.15s",
+      "silky sub-bass sweep synchronizing with the dark-mode wipe from 1.2s to 2.3s"
+    ],
+    "ambience": "Dead-quiet acoustic soundstage.",
+    "music": "Single resonant warm synth chord resolving cleanly by 3.8s."
+  },
+  "negative_constraints": [
+    "warped laptop hinge geometry",
+    "screen flicker during lighting transition",
+    "brand logos on bezel or lid",
+    "banding in dark background gradient",
+    "watermarks"
+  ],
+  "notes": "Compact 4-second reveal shot built for dark-mode launches, changelog GIFs, and product teaser transitions.",
+  "tags": [
+    "dark-mode",
+    "workspace",
+    "feature-reveal",
+    "teaser",
+    "laptop"
+  ]
+}

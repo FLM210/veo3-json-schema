@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Minimalist Evening Desk Setup Warm Glow Reveal",
+  "category": "social-vertical-9x16",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 6,
+  "subject": "A clean walnut-and-matte-black minimalist creative desk setup featuring an ultrawide monitor mounted on a floating arm, a warm monitor light bar, compact mechanical keyboard, and a small stoneware vase with dried eucalyptus.",
+  "action": "Starting in cool dusky twilight, a hand reaches into frame to tap a brass rotary desk dimmer; immediately the monitor light bar and a warm hidden LED cove strip illuminate smoothly in sequence, transforming the workspace into a cozy golden sanctuary.",
+  "environment": "Compact modern apartment creative corner with dark vertical oak wall slats, tidy invisible cable management, and deep evening blue hour outside a sheer-curtained window.",
+  "camera": {
+    "movement": "tilt-down",
+    "shot_size": "medium-wide",
+    "angle": "three-quarter",
+    "lens_mm": 28,
+    "depth_of_field": "medium",
+    "stabilization": "gimbal-smooth"
+  },
+  "lighting": "Smoothly transitions at 1.4s from cool 6800K dusk ambient twilight into rich 2900K warm indirect practical lighting grazing the wood slats and wool desk mat.",
+  "color_palette": [
+    "warm walnut grain (#5B3E2B)",
+    "amber cove glow (#F59E0B)",
+    "twilight window blue (#1E3A8A)",
+    "matte obsidian hardware (#111317)"
+  ],
+  "style": "Cozy high-craft vertical workspace showcase, crisp architectural symmetry, smooth dynamic exposure transition, clean modern editorial grade.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "satisfying tactile brass rotary click at 1.3s",
+      "soft subtle warm analog hum rising gently as lights fade on from 1.4s to 3.0s"
+    ],
+    "ambience": "Peaceful evening apartment hush.",
+    "music": "Warm chillhop electric guitar and soft brushed beat at 86 BPM dropping in right on the light cue at 1.4s."
+  },
+  "negative_constraints": [
+    "messy tangled desk wires",
+    "blinding neon rainbow RGB strips",
+    "flickering LED banding",
+    "branded monitor logos",
+    "watermarks"
+  ],
+  "notes": "Proven vertical format for productivity gear showcases, cozy workspace transitions, and creator affiliate reels.",
+  "tags": [
+    "workspace-setup",
+    "cozy-workspace",
+    "lighting-reveal",
+    "vertical-reel",
+    "minimalist"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "veo3-json-schema",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON Schema Draft-07 specification, TypeScript types, Node.js and Python CLI validators, and 25 schema-validated structured JSON prompt presets for Veo 3.1 video workflows.",
+  "type": "module",
+  "license": "MIT",
+  "author": "rxopy.online",
+  "homepage": "https://github.com/FLM210/veo3-json-schema",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FLM210/veo3-json-schema.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FLM210/veo3-json-schema/issues"
+  },
+  "keywords": [
+    "veo3",
+    "veo-3-1",
+    "json-schema",
+    "prompt-engineering",
+    "video-generation",
+    "structured-prompts",
+    "cli-validator",
+    "typescript"
+  ],
+  "bin": {
+    "veo3-validate": "./bin/veo3-validate.mjs"
+  },
+  "types": "./types/veo3-prompt.d.ts",
+  "files": [
+    "bin/",
+    "python/",
+    "presets/",
+    "schema/",
+    "types/",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "validate": "node bin/veo3-validate.mjs --strict presets",
+    "list": "node bin/veo3-validate.mjs --list presets",
+    "test": "node --test test/validate.test.mjs",
+    "test:python": "python -m unittest discover -s test -p \"test_*.py\" -v",
+    "test:all": "npm run validate && npm test && npm run test:python"
+  }
+}

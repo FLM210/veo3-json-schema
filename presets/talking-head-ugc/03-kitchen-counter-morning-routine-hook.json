@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Kitchen Counter Morning Routine UGC Hook",
+  "category": "talking-head-ugc",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 6,
+  "subject": "An upbeat lifestyle creator in their late twenties wearing a soft heather-gray cotton sweatshirt, standing behind a bright white marble kitchen island holding a matte ceramic mug while speaking casually to camera.",
+  "action": "Taking a quick half-step toward the countertop while stirring the mug lightly with a small brass spoon, then gesturing casually with the free hand to deliver an engaging three-second opening hook.",
+  "environment": "Airy sunlit residential kitchen with open wooden shelving, potted fresh basil on the windowsill, morning sunlight streaming across white ceramic subway tiles.",
+  "camera": {
+    "movement": "static",
+    "shot_size": "medium",
+    "angle": "eye-level",
+    "lens_mm": 26,
+    "depth_of_field": "medium",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Crisp warm morning sunlight bouncing softly off the white marble countertop for natural under-eye fill, balanced by soft skylight from a kitchen window.",
+  "color_palette": [
+    "heather cotton gray (#9CA3AF)",
+    "morning marble white (#F8FAFC)",
+    "warm oak cabinetry (#C7A17A)",
+    "fresh basil green (#4D7C0F)"
+  ],
+  "style": "Relatable everyday vertical UGC creator video, clean handheld-tripod realism, crisp natural voice pickup, authentic morning warmth.",
+  "audio": {
+    "dialogue": "Speaker (bright, relatable, unscripted feel): 'I honestly thought this ten-minute morning checklist was hype until I tried it all week—here is the one habit that actually stuck.'",
+    "sfx": [
+      "gentle brass spoon clink inside ceramic mug at 1.4s",
+      "soft mug set-down onto marble counter at 4.6s"
+    ],
+    "ambience": "Quiet bright morning apartment kitchen with very faint distant birdsong.",
+    "music": "none"
+  },
+  "negative_constraints": [
+    "recognizable grocery or beverage brand labels",
+    "awkward robotic shoulder posture",
+    "flickering kitchen lighting",
+    "auto-generated gibberish on-screen text",
+    "watermarks"
+  ],
+  "notes": "Classic vertical UGC opener for wellness, habit-tracking apps, or kitchenware creator testimonials.",
+  "tags": [
+    "ugc-hook",
+    "morning-routine",
+    "kitchen",
+    "lifestyle",
+    "vertical"
+  ]
+}

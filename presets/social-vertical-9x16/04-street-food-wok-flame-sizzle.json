@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Night Market Carbon-Steel Wok Flame Sizzle",
+  "category": "social-vertical-9x16",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 4,
+  "subject": "A seasoned dark carbon-steel wok tossed dynamically over a roaring blue-and-amber gas jet burner, launching glossy charred noodles, sliced red chilies, and crisp green scallions high into a brief golden flash of wok flame.",
+  "action": "In punchy slight slow motion, the chef flicks the wok wrist-upward; noodles and vibrant vegetables arc cleanly through a burst of glowing flame and rising aromatic smoke before landing smoothly back in the sizzling pan.",
+  "environment": "Vibrant open-air night street-food stall with stainless-steel prep counters, warm hanging bare filament bulbs, and bustling colorful evening market bokeh behind.",
+  "camera": {
+    "movement": "handheld-energetic",
+    "shot_size": "close-up",
+    "angle": "three-quarter",
+    "lens_mm": 35,
+    "depth_of_field": "shallow",
+    "stabilization": "natural-handheld"
+  },
+  "lighting": "Dynamic firelight key from the blazing wok flare illuminating flying oil droplets and vibrant green scallions, contrasted with deep moody night market surroundings and warm overhead tungsten bulbs.",
+  "color_palette": [
+    "blazing wok flame gold (#FB923C)",
+    "seasoned carbon steel (#18181B)",
+    "fresh scallion emerald (#22C55E)",
+    "chili crimson (#EF4444)"
+  ],
+  "style": "Visceral street-food documentary vertical reel, razor-sharp crisp fire and droplet motion, vibrant appetizing natural color contrast, high-energy culinary rhythm.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "explosive gas burner roar and hot oil flash sizzle at 0.6s",
+      "metallic ladle scrape and rapid wok toss clatter at 1.9s",
+      "intense crisp pan sear as ingredients land at 2.9s"
+    ],
+    "ambience": "Lively outdoor evening night market buzz.",
+    "music": "none"
+  },
+  "negative_constraints": [
+    "cartoonish CGI fire overlays",
+    "melted rubbery noodles",
+    "motion blur obscuring the ingredients",
+    "readable brand logos on condiment bottles",
+    "watermarks"
+  ],
+  "notes": "Immediate thumb-stopping 4-second culinary hook for food creators, recipe apps, and travel shorts.",
+  "tags": [
+    "street-food",
+    "wok",
+    "culinary-hook",
+    "high-energy",
+    "vertical-reel"
+  ]
+}

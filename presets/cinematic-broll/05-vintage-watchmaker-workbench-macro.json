@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Master Watchmaker Mechanical Movement Macro",
+  "category": "cinematic-broll",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "An open unbranded mechanical watch movement clamped in a brass holder, revealing exposed blued-steel screws, ruby jewel bearings, and an oscillating gold balance wheel.",
+  "action": "Fine steel watchmaker tweezers enter gently from camera right to seat a microscopic brass gear onto a ruby pivot; once seated, the intricate gear train engages and the golden balance wheel ticks smoothly into steady rhythmic oscillation.",
+  "environment": "Traditional horology wooden workbench lined with green anti-glare leather mat, brass loupes, miniature screwdrivers, and glass parts trays softly blurred in warm workshop background.",
+  "camera": {
+    "movement": "macro-glide",
+    "shot_size": "insert-macro",
+    "angle": "high-angle",
+    "lens_mm": 105,
+    "depth_of_field": "shallow",
+    "stabilization": "slider-motorized"
+  },
+  "lighting": "Focused 4200K articulated bench lamp illuminating brushed brass bevels and crimson ruby reflections with jewel-like precision while the surrounding workshop recedes into rich amber shadow.",
+  "color_palette": [
+    "brushed horology brass (#C9A24B)",
+    "tempered blued steel (#2563EB)",
+    "synthetic ruby crimson (#BE123C)",
+    "heritage workbench green (#1F3D2F)"
+  ],
+  "style": "Precision horology documentary macro cinematography, razor-sharp metallic micro-engraving, ultra-shallow focal plane, patient meditative rhythm.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "delicate metallic tweezer micro-click seating gear at 3.2s",
+      "crisp steady 4Hz mechanical watch escapement ticking emerging clearly from 3.8s to 7.8s"
+    ],
+    "ambience": "Hushed timeless workshop quiet.",
+    "music": "Minimalist chamber strings plucking lightly in sync with the mechanical tick."
+  },
+  "negative_constraints": [
+    "warped or melting gear teeth",
+    "recognizable luxury watch brand engravings",
+    "shaky out-of-focus macro hunting",
+    "plastic metallic textures",
+    "watermarks"
+  ],
+  "notes": "Ideal precision-craft B-roll for engineering reliability stories, artisanal documentaries, or detail-focused brand films.",
+  "tags": [
+    "horology",
+    "macro",
+    "precision",
+    "craftsmanship",
+    "mechanical"
+  ]
+}

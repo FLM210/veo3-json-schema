@@ -1,0 +1,17 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node & Python caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+coverage/
+
+# Logs & temporary files
+*.log
+tmp/
+.env
+.env.*

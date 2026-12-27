@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "title": "Custom Aluminum Mechanical Keyboard Desk Unboxing",
+  "category": "ecommerce-commercial",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "A 75-percent CNC-machined forest-green anodized aluminum mechanical keyboard with matte cream PBT keycaps, terracotta accent escape and enter keys, and a coiled braided USB-C cable.",
+  "action": "Two hands lift the rigid matte-black presentation lid smoothly off the custom box, carefully lift out the heavy aluminum keyboard, set it solidly onto a charcoal wool desk mat, plug in the braided cable, and tap a crisp three-second typing cadence.",
+  "environment": "Warm Scandinavian designer workspace viewed from above, with natural ash wood desk edges, a brass pen, and soft morning daylight crossing the textured wool mat.",
+  "camera": {
+    "movement": "slow-push-in",
+    "shot_size": "overhead-flatlay",
+    "angle": "overhead",
+    "lens_mm": 35,
+    "depth_of_field": "medium",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Soft expansive north-facing window light at 5000K raking slightly from upper-left to cast subtle tactile shadows around every sculpted keycap row without harsh specular hotspots.",
+  "color_palette": [
+    "anodized forest green (#234236)",
+    "warm cream PBT (#EFECE4)",
+    "terracotta accent (#C85A3A)",
+    "charcoal wool felt (#2E3033)"
+  ],
+  "style": "Satisfying ASMR-driven desktop hardware commercial, ultra-clean top-down framing, crisp tactile material fidelity, calm unhurried unboxing choreography.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "smooth pressurized cardboard box lid slide at 0.8s",
+      "solid weighted aluminum thud onto wool desk mat at 3.2s",
+      "crisp metallic USB-C plug click at 4.6s",
+      "deep creamy thocky mechanical keystrokes from 5.3s to 7.6s"
+    ],
+    "ambience": "Clean quiet home office room tone.",
+    "music": "none"
+  },
+  "negative_constraints": [
+    "scrambled unreadable keycap legends",
+    "extra fingers or awkward hand clipping",
+    "cluttered messy desk cables",
+    "harsh fluorescent reflections",
+    "watermarks"
+  ],
+  "notes": "Diegetic-only ASMR audio mix highlights switch acoustics, making this ideal for enthusiast hardware stores and creator workspace sponsors.",
+  "tags": [
+    "keyboard",
+    "unboxing",
+    "asmr",
+    "overhead",
+    "hardware-gear"
+  ]
+}

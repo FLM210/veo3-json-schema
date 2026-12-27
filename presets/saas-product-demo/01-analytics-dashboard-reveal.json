@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "title": "SaaS Revenue Analytics Dashboard Reveal",
+  "category": "saas-product-demo",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 6,
+  "subject": "An ultrathin brushed-aluminum desktop monitor displaying a crisp dark-slate revenue analytics interface with live line charts, retention cohorts, and clean KPI metric cards.",
+  "action": "A pointer glides across the primary weekly revenue chart; as it hovers over the rightmost data peak, a translucent tooltip expands smoothly while three secondary sparkline cards cascade upward with subtle micro-animations.",
+  "environment": "Minimalist architectural studio desk made of matte pale oak, with a recessed wireless charging pad, a ceramic mug positioned out of focus to the left, and soft vertical window blinds casting faint geometric lines across a warm gray plaster wall behind.",
+  "camera": {
+    "movement": "slow-push-in",
+    "shot_size": "medium-close-up",
+    "angle": "three-quarter",
+    "lens_mm": 50,
+    "depth_of_field": "shallow",
+    "stabilization": "slider-motorized"
+  },
+  "lighting": "Balanced softbox key light from camera left at 5200K paired with natural screen luminance illuminating the matte desk surface; controlled anti-glare reflection across the glass bezel with soft edge falloff.",
+  "color_palette": [
+    "midnight slate (#0F172A)",
+    "electric teal (#14B8A6)",
+    "crisp ivory (#F8FAFC)",
+    "warm pale oak (#D6C7B2)"
+  ],
+  "style": "High-end commercial software launch cinematography, razor-sharp display legibility, tactile physical hardware paired with clean motion design, subtle organic micro-contrast without synthetic bloom.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "soft tactile trackpad click at 1.2s",
+      "subtle airy UI hover chime as tooltip opens at 2.4s",
+      "gentle low-frequency whoosh matching the card cascade at 3.5s"
+    ],
+    "ambience": "Quiet modern design studio room tone with faint air conditioning hush.",
+    "music": "Minimalist electronic marimba pulse at 104 BPM with warm sub-bass swell, fading cleanly at 5.8s."
+  },
+  "negative_constraints": [
+    "garbled UI typography",
+    "moiré screen interference",
+    "floating third-party brand logos",
+    "overexposed screen glare",
+    "jittery camera shake",
+    "watermarks"
+  ],
+  "notes": "Ideal hero B-roll for homepage headers or feature release sizzle reels; leave top-left margin clear for optional post-production captions.",
+  "tags": [
+    "saas",
+    "analytics",
+    "dashboard",
+    "product-launch",
+    "desktop-ui"
+  ]
+}

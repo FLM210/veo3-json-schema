@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Artisan Ceramic Espresso Pour Macro",
+  "category": "ecommerce-commercial",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 6,
+  "subject": "A hand-thrown speckled matte-terracotta espresso cup resting on a matching saucer beneath a polished stainless-steel bottomless portafilter extracting rich hazelnut-striped crema.",
+  "action": "A glossy syrupy double espresso stream pulls evenly from the center of the basket into the warm ceramic cup, building thick tiger-striped crema as delicate curls of aromatic steam rise slowly through backlight.",
+  "environment": "Warm artisanal kitchen bar with a dark oiled walnut countertop, soft matte stone backsplash, and faint morning greenery blurred beyond an adjacent window.",
+  "camera": {
+    "movement": "macro-glide",
+    "shot_size": "insert-macro",
+    "angle": "eye-level",
+    "lens_mm": 100,
+    "depth_of_field": "shallow",
+    "stabilization": "slider-motorized"
+  },
+  "lighting": "Warm 3400K golden morning rim light coming from back-left to illuminate rising steam wisps and liquid specular sheen, balanced by a soft warm bounce fill on the ceramic glaze texture.",
+  "color_palette": [
+    "roasted hazelnut crema (#A46434)",
+    "deep espresso umber (#2B1810)",
+    "speckled clay terracotta (#C78A68)",
+    "warm walnut brown (#4A3222)"
+  ],
+  "style": "Tactile luxury tabletop food-and-beverage commercial, creamy macro bokeh, rich liquid viscosity realism, natural slight film grain without artificial gloss.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "steady rhythmic espresso extraction hum and rich liquid trickle from 0.2s to 5.2s",
+      "soft ceramic cup resonance as crema thickens near 4.5s"
+    ],
+    "ambience": "Quiet warm morning kitchen room tone.",
+    "music": "Warm plucked upright bass and gentle brushed snare jazz motif at 84 BPM."
+  },
+  "negative_constraints": [
+    "unnatural watery coffee flow",
+    "floating deformed droplets",
+    "metallic machine brand badges",
+    "over-sharpened artificial steam",
+    "flickering liquid reflections"
+  ],
+  "notes": "Ideal hero shot for specialty coffee roasters, ceramic tableware shops, or home espresso gear stores.",
+  "tags": [
+    "coffee",
+    "ceramic",
+    "macro",
+    "tabletop",
+    "beverage-ad"
+  ]
+}

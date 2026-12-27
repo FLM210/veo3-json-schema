@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Iced Ceremonial Matcha Latte Cascading Pour",
+  "category": "social-vertical-9x16",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 6,
+  "subject": "A tall fluted crystal glass packed with glistening clear ice cubes and cold oat milk, positioned center-frame as vivid emerald whisked ceremonial matcha pours smoothly from a handmade black ceramic spouted bowl above.",
+  "action": "Rich velvety green matcha cascades over the ice cubes, blooming downward into swirling emerald clouds suspended inside the creamy oat milk while condensation beads slowly slide down the exterior glass ridges.",
+  "environment": "Bright minimalist sunlit home coffee bar with pale honed marble countertop, linen coaster, and a soft ceramic bamboo whisk resting out of focus in the background.",
+  "camera": {
+    "movement": "slow-push-in",
+    "shot_size": "close-up",
+    "angle": "eye-level",
+    "lens_mm": 65,
+    "depth_of_field": "shallow",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Crisp bright side-backlight from a tall morning window at 5400K illuminating the translucent ice facets and swirling green-white milk gradients with luminous brilliance.",
+  "color_palette": [
+    "ceremonial matcha green (#4C8B3B)",
+    "creamy oat ivory (#F6F2E9)",
+    "crystal ice highlight (#E0F2FE)",
+    "matte black ceramic (#1F2124)"
+  ],
+  "style": "Satisfying vertical aesthetic beverage reel, crisp high-frame-rate fluid marbling, vibrant clean daylight tones, zero visual noise.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "crisp ice cubes cracking and shifting inside glass at 0.5s",
+      "smooth resonant liquid pour cascading over ice from 0.9s to 4.8s",
+      "gentle ceramic bowl lift away at 5.2s"
+    ],
+    "ambience": "Quiet airy sunlit morning kitchen stillness.",
+    "music": "none"
+  },
+  "negative_constraints": [
+    "muddy brown-green matcha color",
+    "unnatural gelatinous milk swirls",
+    "cluttered countertop labels",
+    "harsh overhead glare streaks",
+    "watermarks"
+  ],
+  "notes": "High-retention aesthetic vertical opener for short-form social feeds and cafe lifestyle channels; leave upper third clear for headline hooks.",
+  "tags": [
+    "matcha",
+    "beverage",
+    "asmr-pour",
+    "aesthetic",
+    "vertical-reel"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Rainy Neon Urban Alley Reflections",
+  "category": "cinematic-broll",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "A rain-slicked narrow stone alleyway lined with warm glowing paper lanterns, softly humming steam vents, and a lone pedestrian carrying a clear vinyl umbrella walking calmly away into the misty distance.",
+  "action": "Steady rain streaks down past illuminated eaves, rippling across dark mirror-like puddles that shimmer with vertical streaks of amber and cyan reflection as the pedestrian steps smoothly past a glowing storefront doorway.",
+  "environment": "Quiet late-night East Asian urban backstreet with weathered dark timber awnings, coiled overhead utility wires, glistening stone tiles, and gentle mist rising from a street-level kitchen exhaust grate.",
+  "camera": {
+    "movement": "dolly-in",
+    "shot_size": "wide",
+    "angle": "low-angle",
+    "lens_mm": 35,
+    "depth_of_field": "medium",
+    "stabilization": "gimbal-smooth"
+  },
+  "lighting": "Rich practical lighting mixing warm 2800K amber lantern glow on the left with cool 5800K teal-cyan doorway illumination on the right, mirrored cleanly in wet pavement puddles with deep velvet night shadows.",
+  "color_palette": [
+    "midnight rain slate (#0D131D)",
+    "warm lantern amber (#F59E0B)",
+    "electric wet cyan (#06B6D4)",
+    "crimson awning glow (#DC2626)"
+  ],
+  "style": "35mm anamorphic neo-noir atmospheric cinema, organic halation around practical light sources, subtle oval bokeh, grounded natural rainfall physics.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "steady rain pattering crisply onto clear vinyl umbrella",
+      "soft wet footsteps splashing rhythmically across stone tiles",
+      "gentle hiss of warm steam vent as camera glides past at 3.8s"
+    ],
+    "ambience": "Enveloping late-night urban rain shower with distant muffled traffic hum.",
+    "music": "Sparse atmospheric electric piano chords with deep analog reverb at 72 BPM."
+  },
+  "negative_constraints": [
+    "garbled floating neon signage text",
+    "excessive synthetic lens flares",
+    "warped pedestrian gait or extra limbs",
+    "cartoonish cyberpunk oversaturation",
+    "watermarks"
+  ],
+  "notes": "Versatile moody establishing shot for documentary intros, music visualizers, or contemplative storytelling transitions.",
+  "tags": [
+    "rain",
+    "night-alley",
+    "anamorphic",
+    "atmospheric",
+    "establishing-shot"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "title": "Creator Studio Desk Software Tutorial Intro",
+  "category": "talking-head-ugc",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "A sharp technical educator in their thirties wearing a clean navy cotton overshirt, seated at a tidy creator studio desk with a matte-black broadcast boom microphone neatly positioned at the lower left edge of frame.",
+  "action": "Speaking directly into the lens with clear structured articulation, gesturing calmly toward camera right as if introducing an upcoming walkthrough diagram, then nodding decisively to transition into the demo.",
+  "environment": "Modern dark-wood video creator studio with subtle warm slatted acoustic wall panels, a softly defocused ambient light bar casting muted teal glow on the rear wall, and a sleek secondary monitor out of focus.",
+  "camera": {
+    "movement": "static",
+    "shot_size": "medium-close-up",
+    "angle": "eye-level",
+    "lens_mm": 35,
+    "depth_of_field": "shallow",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Polished three-point studio setup: large soft octagonal key light at 5400K camera right, subtle warm hair rim separating shoulders from the dark wood wall, and restrained teal practical fill in the background.",
+  "color_palette": [
+    "deep studio navy (#1E3A5F)",
+    "warm walnut slats (#5C4033)",
+    "soft ambient teal (#0D9488)",
+    "matte charcoal mic (#18181B)"
+  ],
+  "style": "Polished modern tech-creator studio production, crisp broadcast audio clarity, rich cinema color science, confident educator energy.",
+  "audio": {
+    "dialogue": "Speaker (articulate, calm, authoritative): 'In the next five minutes, I will show you how to validate every prompt file automatically in CI using zero external packages—let us walk through the schema step by step.'",
+    "sfx": [
+      "subtle crisp chair settle sound at 0.3s"
+    ],
+    "ambience": "Dead-quiet acoustically treated broadcast studio room.",
+    "music": "Clean subtle modern tech synth underscore at 100 BPM gently ducked under broadcast voice."
+  },
+  "negative_constraints": [
+    "microphone blocking the speaker's mouth",
+    "harsh glowing RGB gaming clutter",
+    "unnatural eye darting off-axis",
+    "distorted background monitor text",
+    "watermarks"
+  ],
+  "notes": "Ideal horizontal opener for developer tutorials, documentation walkthroughs, and open-source release videos.",
+  "tags": [
+    "tutorial",
+    "creator-studio",
+    "educator",
+    "developer-advocacy",
+    "talking-head"
+  ]
+}

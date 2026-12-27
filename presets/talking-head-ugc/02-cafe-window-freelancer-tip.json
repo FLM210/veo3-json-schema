@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "title": "Sunlit Cafe Window Freelancer Quick Tip",
+  "category": "talking-head-ugc",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 6,
+  "subject": "A creative independent designer in their late twenties wearing round tortoiseshell glasses and a cream linen overshirt, seated by a bright corner cafe window talking directly into a phone-height camera.",
+  "action": "Raising one hand naturally to count two quick points while speaking briskly and warmly to the viewer, glancing briefly down toward a ceramic coffee cup before returning bright eye contact on the closing punchline.",
+  "environment": "Neighborhood specialty coffee shop interior with warm brick accents, large sunlit glass window behind camera-left, and softly blurred cafe patrons in the distant background.",
+  "camera": {
+    "movement": "handheld-subtle",
+    "shot_size": "medium-close-up",
+    "angle": "eye-level",
+    "lens_mm": 28,
+    "depth_of_field": "medium",
+    "stabilization": "natural-handheld"
+  },
+  "lighting": "Bright natural late-morning window daylight illuminating the face evenly with clean glass reflections kept off the eyeglass lenses and warm ambient interior fill.",
+  "color_palette": [
+    "natural cream linen (#F5EFE6)",
+    "warm cafe terracotta (#B56749)",
+    "soft espresso wood (#4B362A)",
+    "daylight sky tint (#DBEAFE)"
+  ],
+  "style": "Authentic vertical creator UGC video shot on modern smartphone wide lens, crisp natural skin detail, genuine conversational pacing, zero studio stiffness.",
+  "audio": {
+    "dialogue": "Speaker (energetic, friendly, natural cadence): 'Quick trick before you render another clip: lock your lens focal length and room tone in JSON first—it cuts wasted takes in half.'",
+    "sfx": [
+      "faint ceramic cup clink in distant cafe background at 4.2s"
+    ],
+    "ambience": "Light authentic coffee-shop background murmur kept cleanly below voice intelligibility.",
+    "music": "none"
+  },
+  "negative_constraints": [
+    "harsh glare obscuring eyes behind glasses",
+    "warped hand fingers while counting",
+    "unnatural over-smoothed beauty filter",
+    "baked-in distorted captions",
+    "watermarks"
+  ],
+  "notes": "Native vertical UGC hook tailored for creator tips, SaaS micro-tutorials, and organic short-form feeds.",
+  "tags": [
+    "ugc",
+    "creator-tip",
+    "cafe",
+    "vertical",
+    "talking-head"
+  ]
+}

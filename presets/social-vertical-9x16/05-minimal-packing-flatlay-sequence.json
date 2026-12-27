@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Minimalist Weekend Carry-On Flatlay Packing",
+  "category": "social-vertical-9x16",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 6,
+  "subject": "An open matte-sand polycarbonate carry-on suitcase framed strictly top-down on a crisp cream linen bedsheet, alongside neatly rolled neutral garments, a compact mirrorless camera, matte travel pouch, and canvas sneakers.",
+  "action": "A pair of hands enters swiftly from opposite edges of frame in crisp rhythmic choreography, slotting two compression packing cubes, the matte toiletry pouch, and the compact camera neatly into place before zipping the internal mesh divider shut in one smooth pull.",
+  "environment": "Bright sunlit minimalist bedroom viewed strictly overhead, featuring soft natural linen wrinkles and crisp clean architectural floor lines along the outer edge.",
+  "camera": {
+    "movement": "static",
+    "shot_size": "overhead-flatlay",
+    "angle": "overhead",
+    "lens_mm": 28,
+    "depth_of_field": "deep",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Even diffused 5400K midday skylight across the entire flatlay plane, producing clean soft contact shadows around every packed object with crisp fabric weave detail.",
+  "color_palette": [
+    "matte desert sand (#D6C6B2)",
+    "crisp linen ivory (#F7F4EE)",
+    "charcoal tech pouch (#27272A)",
+    "muted sage knit (#6B7F6E)"
+  ],
+  "style": "Ultra-satisfying symmetrical travel organization vertical reel, snappy tactile pacing, clean modern editorial geometry, bright neutral palette.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "soft rhythmic fabric compression thuds as packing cubes drop in at 0.8s and 2.0s",
+      "crisp nylon pouch snap placement at 3.3s",
+      "clean continuous metallic suitcase mesh zipper zip from 4.4s to 5.6s"
+    ],
+    "ambience": "Bright quiet apartment bedroom room tone.",
+    "music": "Upbeat minimalist percussion and marimba click track at 116 BPM aligned to packing beats."
+  },
+  "negative_constraints": [
+    "recognizable luggage or camera brand logos",
+    "warped distorted hands",
+    "cluttered overflowing garments",
+    "harsh diagonal flash shadows",
+    "watermarks"
+  ],
+  "notes": "Satisfying vertical travel-prep template suited for minimalist gear brands, travel guides, and packing checklist reels.",
+  "tags": [
+    "travel",
+    "flatlay",
+    "packing",
+    "minimalist",
+    "vertical-reel"
+  ]
+}

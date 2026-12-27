@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Artisan Sourdough Bakery Morning Steam",
+  "category": "cinematic-broll",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 6,
+  "subject": "A baker's flour-dusted hands tearing open a freshly baked crusty country sourdough boule resting on a scarred wooden butcher block.",
+  "action": "As the caramelized blistered crust crackles open, thick luminous tendrils of hot white steam billow upward into a slanted shaft of morning sunlight, revealing a soft open honeycomb crumb inside.",
+  "environment": "Warm pre-dawn neighborhood artisan bakery with stacked rattan proofing baskets, floating dust motes of fine wheat flour in the air, terracotta tiles, and glowing deck ovens softly blurred behind.",
+  "camera": {
+    "movement": "slow-push-in",
+    "shot_size": "close-up",
+    "angle": "three-quarter",
+    "lens_mm": 65,
+    "depth_of_field": "shallow",
+    "stabilization": "gimbal-smooth"
+  },
+  "lighting": "Strong directional 3600K early-morning sunbeam slanting diagonally through a frosted storefront window, illuminating floating flour particles and billowing steam against warm shaded wood tones.",
+  "color_palette": [
+    "caramelized crust bronze (#9A5828)",
+    "warm wheat flour cream (#F3E8D2)",
+    "toasted wood umber (#4A3423)",
+    "soft sunlit gold (#E9C46A)"
+  ],
+  "style": "Warm culinary documentary cinematography on vintage cinema primes, tactile natural texture, gentle organic motion, authentic unpolished craft.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "crisp dry crackle of blistered sourdough crust breaking at 1.1s",
+      "soft gentle rush of escaping hot steam from 1.6s to 4.5s",
+      "distant metal baking sheet clatter in background at 4.8s"
+    ],
+    "ambience": "Cozy early-morning bakery warmth with low distant oven fan hum.",
+    "music": "Gentle fingerpicked acoustic nylon-string guitar motif at 80 BPM."
+  },
+  "negative_constraints": [
+    "plastic or rubbery bread interior",
+    "unnatural smoke instead of light steam",
+    "extra or merged fingers",
+    "clinical cold lighting",
+    "watermarks"
+  ],
+  "notes": "Rich sensory culinary B-roll for hospitality stories, craft food documentaries, or artisanal lifestyle intros.",
+  "tags": [
+    "bakery",
+    "sourdough",
+    "culinary",
+    "craft",
+    "morning-light"
+  ]
+}

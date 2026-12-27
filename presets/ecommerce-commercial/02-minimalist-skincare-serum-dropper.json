@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Minimalist Botanical Skincare Serum Dropper",
+  "category": "ecommerce-commercial",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 6,
+  "subject": "An unbranded frosted amber glass skincare serum bottle with a matte-white collar and glass pipette hovering directly above the open bottle neck, holding a luminous golden oil droplet.",
+  "action": "A single crystal-clear amber serum droplet detaches gracefully from the pipette tip in crisp slight slow motion, falling cleanly into a shallow ripple of golden serum resting on a smooth wet travertine stone slab below.",
+  "environment": "Sunlit minimalist botanical spa set built from sculpted travertine blocks, subtle water caustics dancing gently across a warm ivory limestone wall, and a blurred eucalyptus leaf silhouette casting dappled shadow.",
+  "camera": {
+    "movement": "slow-push-in",
+    "shot_size": "extreme-close-up",
+    "angle": "eye-level",
+    "lens_mm": 90,
+    "depth_of_field": "shallow",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Crisp diffused 5400K sunlight filtered through organic foliage creating soft moving dappled highlights and glowing translucent refraction through the amber glass and falling serum drop.",
+  "color_palette": [
+    "luminous botanical amber (#D9822B)",
+    "warm limestone cream (#F4EFE6)",
+    "frosted alabaster (#FAF8F5)",
+    "muted sage shadow (#7E8F7C)"
+  ],
+  "style": "Editorial clean-beauty commercial cinematography, optical macro refraction accuracy, calm sensual rhythm, high dynamic range highlights with silky midtones.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "delicate glass pipette lift clink at 0.7s",
+      "crystalline resonant liquid drop plink with subtle ripple tail at 2.9s"
+    ],
+    "ambience": "Serene spa studio stillness with whisper-soft air.",
+    "music": "Airy glass harp and warm sustained cello harmonic swell at 76 BPM."
+  },
+  "negative_constraints": [
+    "gibberish printed text on bottle label",
+    "plastic-looking oil droplets",
+    "harsh clinical fluorescent glare",
+    "distorted glass refraction artifacts",
+    "branded cosmetic trademarks"
+  ],
+  "notes": "Keep the bottle label intentionally blank or minimal solid matte so post-production compositing or brand packshots drop in seamlessly.",
+  "tags": [
+    "skincare",
+    "beauty",
+    "serum",
+    "glass-macro",
+    "luxury-ecom"
+  ]
+}

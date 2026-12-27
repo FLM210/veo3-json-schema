@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "title": "Alpine Sunrise Cloud Sea Aerial Glide",
+  "category": "cinematic-broll",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "A jagged granite alpine ridge dusted with fresh overnight snow piercing above a vast slow-rolling sea of silver valley clouds at first light.",
+  "action": "The camera glides steadily forward along the knife-edge mountain crest as the rising sun clears the far horizon, igniting the snowy peaks in warm golden-rose alpenglow while wispy cloud tendrils spill over a low saddle below.",
+  "environment": "High-altitude rugged alpine mountain range with sculpted wind-swept snowdrifts, exposed dark slate rock faces, and endless sunlit cloud inversions stretching to the distant horizon.",
+  "camera": {
+    "movement": "aerial-glide",
+    "shot_size": "extreme-wide",
+    "angle": "high-angle",
+    "lens_mm": 24,
+    "depth_of_field": "deep",
+    "stabilization": "drone-stabilized"
+  },
+  "lighting": "Low-angle 3000K golden-hour sunrise grazing the upper ridges in warm amber-pink light while deep valleys below rest in cool 7000K indigo-blue shadow.",
+  "color_palette": [
+    "alpenglow rose gold (#F4A261)",
+    "glacier snow white (#F8FAFC)",
+    "deep alpine indigo (#1E293B)",
+    "misty lavender horizon (#94A3B8)"
+  ],
+  "style": "Large-format natural-history documentary aerial cinematography, razor-sharp distant mountain detail, fluid smooth elevation glide, restrained cinematic color grading.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "soft high-altitude mountain wind whistling gently across snow ridge"
+    ],
+    "ambience": "Expansive tranquil alpine dawn air with crisp distant wind gusts.",
+    "music": "Sweeping warm orchestral strings and subtle French horn swell building slowly from 1.0s to 7.8s."
+  },
+  "negative_constraints": [
+    "warped melting mountain peaks",
+    "drone propeller shadows in frame",
+    "over-processed HDR sky halos",
+    "unnatural timelapse cloud speed",
+    "watermarks"
+  ],
+  "notes": "Ideal inspirational opener for brand manifestos, travel documentaries, or keynote background visuals.",
+  "tags": [
+    "alpine",
+    "sunrise",
+    "aerial",
+    "landscape",
+    "documentary"
+  ]
+}

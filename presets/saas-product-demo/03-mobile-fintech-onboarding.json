@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "title": "Mobile Expense App One-Tap Onboarding",
+  "category": "saas-product-demo",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 6,
+  "subject": "A frameless matte-black smartphone held naturally in one hand, displaying a clean light-mode personal budget application with minimalist category rings and a prominent emerald confirmation button.",
+  "action": "The user's thumb taps the primary confirmation button; the card smoothly morphs into a circular progress ring that completes in one fluid sweep, revealing a checkmark badge and a neatly aligned monthly spending summary.",
+  "environment": "Bright sunlit morning cafe tabletop made of honed travertine stone, with a half-full glass of iced black coffee and a folded canvas tote bag softly blurred in the upper frame.",
+  "camera": {
+    "movement": "handheld-subtle",
+    "shot_size": "close-up",
+    "angle": "high-angle",
+    "lens_mm": 40,
+    "depth_of_field": "shallow",
+    "stabilization": "natural-handheld"
+  },
+  "lighting": "Soft morning daylight streaming through a nearby cafe window from top-right, wrapping cleanly over the hand and stone surface while keeping screen contrast crisp and reflection-free.",
+  "color_palette": [
+    "pure alabaster (#FFFFFF)",
+    "emerald confirmation (#059669)",
+    "warm travertine (#E7DFD5)",
+    "espresso ink (#1C1917)"
+  ],
+  "style": "Clean modern fintech product showcase shot on full-frame digital cinema camera, crisp natural daylight realism, fluid 60fps-feel UI transitions with zero visual clutter.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "light glass screen tap at 1.1s",
+      "soft haptic thump and bright double-tone confirmation chime at 2.8s",
+      "faint ice clink in nearby glass at 4.9s"
+    ],
+    "ambience": "Gentle morning cafe murmur with distant espresso machine steam kept very low in the mix.",
+    "music": "Upbeat plucked acoustic-electronic groove at 112 BPM entering softly after the confirmation chime."
+  },
+  "negative_constraints": [
+    "extra or deformed thumb joints",
+    "blurry unreadable phone interface",
+    "harsh overhead ceiling glare on screen",
+    "recognizable brand phone logos",
+    "awkward text overlays"
+  ],
+  "notes": "Vertical mobile app ad hook; keep the top 15% and bottom 20% clear for platform UI safe zones.",
+  "tags": [
+    "mobile-app",
+    "fintech",
+    "onboarding",
+    "vertical-demo",
+    "ui-interaction"
+  ]
+}

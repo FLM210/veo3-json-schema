@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Performance Running Shoe Rain Splash Impact",
+  "category": "ecommerce-commercial",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 4,
+  "subject": "An unbranded technical performance running shoe crafted from breathable charcoal-and-volt engineered mesh with a sculpted white foam midsole landing decisively onto wet dark asphalt.",
+  "action": "In crisp high-speed slow motion, the outsole strikes a shallow reflective puddle on the asphalt, sending a symmetrical crown of sharp backlit water droplets arcing outward as the responsive foam midsole compresses and springs cleanly forward.",
+  "environment": "Dawn urban bridge roadway dampened by fresh rain, with blurred warm sodium streetlamps and misty river skyline bokeh in the distant background.",
+  "camera": {
+    "movement": "tracking-left",
+    "shot_size": "close-up",
+    "angle": "low-angle",
+    "lens_mm": 50,
+    "depth_of_field": "shallow",
+    "stabilization": "gimbal-smooth"
+  },
+  "lighting": "Dramatic cool dawn twilight key light at 6500K combined with strong low backlight catching every airborne water droplet as sparkling silver crystals against the dark wet pavement.",
+  "color_palette": [
+    "wet charcoal asphalt (#1F242D)",
+    "electric volt lime (#C4F000)",
+    "crisp foam white (#F8FAFC)",
+    "dawn steel blue (#475569)"
+  ],
+  "style": "High-impact athletic footwear commercial shot at crisp high-shutter slow motion, razor-sharp splash physics, gritty realistic asphalt texture, punchy contrast.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "heavy cinematic low-end footstrike thud at 0.9s",
+      "crisp slowed stereo water spray burst fanning out from 1.0s to 3.4s"
+    ],
+    "ambience": "Cool early-morning urban breeze over damp pavement.",
+    "music": "Driving percussive taiko-and-synth hit syncing with the footstrike at 0.9s."
+  },
+  "negative_constraints": [
+    "recognizable athletic brand swooshes or stripes",
+    "unnatural gelatinous water blobs",
+    "deformed ankle or twisted foot anatomy",
+    "motion blur smearing the shoe silhouette",
+    "watermarks"
+  ],
+  "notes": "High-energy 4-second hero impact shot tailored for paid social openers and athletic ecommerce landing banners.",
+  "tags": [
+    "footwear",
+    "running-shoe",
+    "slow-motion",
+    "water-splash",
+    "athletic-ad"
+  ]
+}

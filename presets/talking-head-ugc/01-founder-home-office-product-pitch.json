@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "title": "Founder Home Office Direct-to-Camera Pitch",
+  "category": "talking-head-ugc",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 8,
+  "subject": "An approachable software founder in their early thirties wearing an olive knit crewneck sweater, seated comfortably at a clean home-office desk, maintaining warm direct eye contact with the camera.",
+  "action": "Speaking with calm confident energy and natural understated hand gestures, the founder leans forward slightly on the second sentence to emphasize the key workflow benefit, finishing with a genuine relaxed smile.",
+  "environment": "Tastefully decorated sunlit home office with floating oak bookshelves holding design books and a trailing pothos plant, soft warm accent floor lamp glowing in the corner, and gentle depth-of-field separation.",
+  "camera": {
+    "movement": "slow-push-in",
+    "shot_size": "medium-close-up",
+    "angle": "eye-level",
+    "lens_mm": 50,
+    "depth_of_field": "shallow",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Soft diffused 5200K daylight key from a large window at 45 degrees camera left, gentle warm 3000K practical lamp accent behind the shoulder, clean catchlights in the speaker's eyes, natural skin tones.",
+  "color_palette": [
+    "muted olive knit (#556B4E)",
+    "warm oak shelf (#C8A986)",
+    "soft ivory plaster (#F3EFEA)",
+    "warm tungsten lamp glow (#F59E0B)"
+  ],
+  "style": "High-trust indie founder launch video aesthetic, natural mirrorless cinema look, crisp lip-sync clarity, genuine conversational realism without overly slick corporate polish.",
+  "audio": {
+    "dialogue": "Speaker (warm, conversational, clear pace): 'We stopped rewriting video prompts from scratch every morning. Once we moved our shots into a validated JSON schema, every team member could reuse camera and audio presets in seconds.'",
+    "sfx": [
+      "subtle soft fabric rustle as speaker leans forward at 3.8s"
+    ],
+    "ambience": "Clean treated home-office room tone with zero echo.",
+    "music": "Warm understated lo-fi electric piano chord bed at 88 BPM tucked far beneath voice."
+  },
+  "negative_constraints": [
+    "desynchronized jaw or robotic lip movement",
+    "plastic airbrushed skin texture",
+    "awkward frozen blinking",
+    "baked-in garbled subtitle captions",
+    "watermarks"
+  ],
+  "notes": "Designed for product launch intros, changelog explainers, and founder-led social or video channel openers.",
+  "tags": [
+    "founder",
+    "talking-head",
+    "product-pitch",
+    "home-office",
+    "ugc"
+  ]
+}

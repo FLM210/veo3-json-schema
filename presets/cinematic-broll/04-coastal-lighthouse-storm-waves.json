@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Coastal Stone Lighthouse Storm Waves",
+  "category": "cinematic-broll",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 6,
+  "subject": "A weathered whitewashed stone lighthouse perched atop jagged dark basalt sea cliffs as towering North Atlantic storm swells explode into dramatic white sea spray below.",
+  "action": "A massive slate-green wave slams forcefully against the cliff base, flinging foamy mist high into the gale while the lighthouse lantern rotates slowly through the heavy overcast gloom, sweeping a pale warm beacon across the rain-swept sky.",
+  "environment": "Wild windswept rocky headland under bruised slate storm clouds, with wet coastal grasses bending flat in the gale and churning foamy ocean swells filling the lower frame.",
+  "camera": {
+    "movement": "pan-right",
+    "shot_size": "wide",
+    "angle": "low-angle",
+    "lens_mm": 50,
+    "depth_of_field": "deep",
+    "stabilization": "locked-tripod"
+  },
+  "lighting": "Moody overcast 6800K maritime storm daylight contrasted sharply by the warm 3000K volumetric beam sweeping steadily from the lighthouse glass lantern room.",
+  "color_palette": [
+    "stormy slate blue (#334155)",
+    "churning sea foam white (#E2E8F0)",
+    "wet basalt charcoal (#1E242B)",
+    "warm beacon amber (#FBBF24)"
+  ],
+  "style": "Epic maritime cinema on large-format digital sensor, crisp water spray dynamics, muted Nordic dramatic color grade, raw elemental atmosphere.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "thunderous ocean wave crash against cliff rock at 1.4s",
+      "hissing curtain of wind-whipped sea spray from 2.0s to 5.4s"
+    ],
+    "ambience": "Howling coastal storm gale and deep rhythmic ocean surf rumble.",
+    "music": "Deep brooding cello drone and distant resonant brass swell."
+  },
+  "negative_constraints": [
+    "unrealistic frozen water droplets",
+    "tilted melting lighthouse tower",
+    "bright sunny blue skies",
+    "heavy digital noise compression",
+    "watermarks"
+  ],
+  "notes": "Dramatic visual metaphor for resilience, cybersecurity reliability, or narrative documentary tension.",
+  "tags": [
+    "lighthouse",
+    "ocean-storm",
+    "waves",
+    "dramatic",
+    "coastal"
+  ]
+}

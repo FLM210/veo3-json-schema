@@ -1,0 +1,270 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/FLM210/veo3-json-schema/main/schema/veo3-prompt.schema.json",
+  "title": "Veo 3.1 Structured Video Prompt",
+  "description": "JSON Schema Draft-07 specification for structured Veo 3.1 video generation prompts, covering visual direction, camera grammar, lighting, color palette, audio layers, and negative constraints.",
+  "type": "object",
+  "required": [
+    "version",
+    "title",
+    "category",
+    "aspect_ratio",
+    "duration_seconds",
+    "subject",
+    "action",
+    "environment",
+    "camera",
+    "lighting",
+    "color_palette",
+    "style",
+    "audio",
+    "negative_constraints"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$",
+      "description": "Schema version identifier (for example, '1.0')."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 120,
+      "description": "Concise human-readable title identifying the shot or preset."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "saas-product-demo",
+        "ecommerce-commercial",
+        "cinematic-broll",
+        "talking-head-ugc",
+        "social-vertical-9x16"
+      ],
+      "description": "Primary production category for organizing prompt templates."
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "enum": [
+        "16:9",
+        "9:16"
+      ],
+      "description": "Output frame aspect ratio supported by Veo 3.1 workflows."
+    },
+    "duration_seconds": {
+      "type": "integer",
+      "enum": [
+        4,
+        6,
+        8
+      ],
+      "description": "Clip length in seconds."
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 800,
+      "description": "Primary subject, physical appearance, materials, clothing, or product details."
+    },
+    "action": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 800,
+      "description": "Chronological motion, gesture, interaction, or physical transition across the clip."
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 800,
+      "description": "Physical setting, background architecture, surface textures, props, and atmosphere."
+    },
+    "camera": {
+      "type": "object",
+      "description": "Structured cinematography parameters controlling framing, lens optics, and motion.",
+      "required": [
+        "movement",
+        "shot_size",
+        "angle",
+        "lens_mm"
+      ],
+      "properties": {
+        "movement": {
+          "type": "string",
+          "enum": [
+            "static",
+            "slow-push-in",
+            "slow-pull-out",
+            "dolly-in",
+            "dolly-out",
+            "tracking-left",
+            "tracking-right",
+            "orbit-left",
+            "orbit-right",
+            "pan-left",
+            "pan-right",
+            "tilt-up",
+            "tilt-down",
+            "handheld-subtle",
+            "handheld-energetic",
+            "crane-up",
+            "crane-down",
+            "macro-glide",
+            "aerial-glide"
+          ],
+          "description": "Camera motion path over the duration of the shot."
+        },
+        "shot_size": {
+          "type": "string",
+          "enum": [
+            "extreme-close-up",
+            "close-up",
+            "medium-close-up",
+            "medium",
+            "medium-wide",
+            "wide",
+            "extreme-wide",
+            "overhead-flatlay",
+            "insert-macro"
+          ],
+          "description": "Framing scale relative to the primary subject."
+        },
+        "angle": {
+          "type": "string",
+          "enum": [
+            "eye-level",
+            "low-angle",
+            "high-angle",
+            "overhead",
+            "dutch-angle",
+            "over-the-shoulder",
+            "three-quarter",
+            "pov"
+          ],
+          "description": "Vertical or relational camera vantage point."
+        },
+        "lens_mm": {
+          "type": "integer",
+          "minimum": 14,
+          "maximum": 200,
+          "description": "Equivalent 35mm focal length in millimeters."
+        },
+        "depth_of_field": {
+          "type": "string",
+          "enum": [
+            "shallow",
+            "medium",
+            "deep"
+          ],
+          "description": "Optional optical depth of field specification."
+        },
+        "stabilization": {
+          "type": "string",
+          "enum": [
+            "locked-tripod",
+            "gimbal-smooth",
+            "slider-motorized",
+            "natural-handheld",
+            "drone-stabilized"
+          ],
+          "description": "Optional rig or stabilization feel."
+        }
+      }
+    },
+    "lighting": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 600,
+      "description": "Key light direction, color temperature, shadow softness, practical sources, and reflections."
+    },
+    "color_palette": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 60
+      },
+      "description": "Dominant and accent colors guiding color grading and set design."
+    },
+    "style": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 600,
+      "description": "Visual treatment, film stock or digital sensor texture, pacing, and editorial aesthetic."
+    },
+    "audio": {
+      "type": "object",
+      "description": "Synchronized audio direction including spoken dialogue, foley effects, room tone, and score.",
+      "required": [
+        "dialogue",
+        "sfx",
+        "ambience",
+        "music"
+      ],
+      "properties": {
+        "dialogue": {
+          "type": "string",
+          "maxLength": 600,
+          "description": "Exact spoken line with delivery cues, or empty string when there is no speech."
+        },
+        "sfx": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 120
+          },
+          "description": "List of distinct sound effects and foley cues timed to on-screen motion."
+        },
+        "ambience": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 300,
+          "description": "Continuous environmental bed or room tone beneath foreground audio."
+        },
+        "music": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 300,
+          "description": "Musical score instrumentation and tempo, or 'none' for diegetic-only sound."
+        }
+      }
+    },
+    "negative_constraints": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 15,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 120
+      },
+      "description": "Explicit artifacts, text overlays, visual distortions, or elements to exclude."
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 1000,
+      "description": "Optional production guidance, timing beat notes, or prompt adaptation tips."
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 40,
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "description": "Optional lowercase hyphenated taxonomy tags."
+    }
+  }
+}

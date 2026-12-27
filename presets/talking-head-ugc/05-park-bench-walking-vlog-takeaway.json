@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Golden Hour Park Walk-and-Talk Takeaway",
+  "category": "talking-head-ugc",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "subject": "An energetic solo builder in their late twenties wearing a lightweight charcoal zip jacket over a crisp white tee, walking smoothly along a tree-lined park footpath while speaking directly into a handheld selfie-distance camera.",
+  "action": "Strolling steadily forward at a relaxed pace as warm afternoon sunlight filters intermittently through overhead maple branches, gesturing naturally with one hand while delivering a concise candid lesson learned.",
+  "environment": "Lively urban park walkway bathed in late-afternoon golden sun, with blurred joggers, green lawns, and dappled tree shadows receding softly along the path behind.",
+  "camera": {
+    "movement": "handheld-subtle",
+    "shot_size": "medium-close-up",
+    "angle": "eye-level",
+    "lens_mm": 24,
+    "depth_of_field": "medium",
+    "stabilization": "natural-handheld"
+  },
+  "lighting": "Warm 3800K golden-hour backlight catching hair edges and shoulder silhouette with natural soft open-shade daylight evenly lighting the face.",
+  "color_palette": [
+    "golden afternoon sun (#F59E0B)",
+    "park foliage green (#3F6212)",
+    "charcoal utility jacket (#27272A)",
+    "crisp cotton white (#F8FAFC)"
+  ],
+  "style": "Spontaneous walk-and-talk vertical founder vlog, crisp stabilized handheld motion, authentic outdoor daylight tone, high viewer retention energy.",
+  "audio": {
+    "dialogue": "Speaker (candid, upbeat, natural breath): 'Biggest takeaway from shipping our open-source schema this week: developers do not want another heavy framework—they want one clean file that validates in under fifty milliseconds.'",
+    "sfx": [
+      "soft rhythmic gravel footpath footsteps beneath voice",
+      "gentle breeze rustling park tree leaves throughout"
+    ],
+    "ambience": "Pleasant late-afternoon city park atmosphere with light distant birdsong.",
+    "music": "none"
+  },
+  "negative_constraints": [
+    "excessive dizzying handheld camera bob",
+    "harsh wind distortion clipping audio",
+    "distorted background pedestrians",
+    "baked-in unreadable social captions",
+    "watermarks"
+  ],
+  "notes": "High-authenticity build-in-public short video format suited for vertical short-form feeds and founder updates.",
+  "tags": [
+    "walk-and-talk",
+    "vlog",
+    "build-in-public",
+    "golden-hour",
+    "vertical"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "title": "Rainy Afternoon Independent Bookshop Window",
+  "category": "social-vertical-9x16",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "subject": "An open clothbound hardcover book resting beside a steaming ribbed glass cup of herbal tea on a weathered oak windowsill lined with soft rain droplets streaking down the glass pane.",
+  "action": "Gentle rain runs in luminous rivulets down the cool windowpane while soft curls of tea steam drift upward across warm amber bookshop shelves; midway through, a hand reaches quietly into frame to turn a single textured paper page.",
+  "environment": "Intimate independent neighborhood bookshop interior with floor-to-ceiling cedar bookshelves, warm brass library lamps, and blurred autumn street umbrellas passing outside in the soft rain.",
+  "camera": {
+    "movement": "slow-pull-out",
+    "shot_size": "medium-close-up",
+    "angle": "eye-level",
+    "lens_mm": 50,
+    "depth_of_field": "shallow",
+    "stabilization": "slider-motorized"
+  },
+  "lighting": "Soft cool overcast 6200K rainy window daylight highlighting raindrops on the glass, contrasted against cozy 2700K warm library lamp glow wrapping the pages and oak sill.",
+  "color_palette": [
+    "warm library amber (#D97706)",
+    "rainy overcast slate (#64748B)",
+    "aged book paper cream (#F5ECD7)",
+    "deep cedar wood (#4A2C1D)"
+  ],
+  "style": "Nostalgic analog-film vertical mood loop, gentle organic grain, tactile paper and raindrop realism, calm meditative pacing.",
+  "audio": {
+    "dialogue": "",
+    "sfx": [
+      "steady delicate rain tapping softly against glass windowpane",
+      "crisp dry paper page turn at 4.1s"
+    ],
+    "ambience": "Cozy hushed bookshop afternoon with gentle rain outside.",
+    "music": "Soft felt upright piano melody in minor-major warmth at 68 BPM."
+  },
+  "negative_constraints": [
+    "gibberish blurred printed book title covers",
+    "unnatural fast raindrop streaks",
+    "warped fingers turning page",
+    "over-saturated orange tint",
+    "watermarks"
+  ],
+  "notes": "High-save vertical aesthetic loop suited for reading apps, audio-book promotions, ambient channels, and quote overlays.",
+  "tags": [
+    "bookshop",
+    "rainy-day",
+    "cozy-aesthetic",
+    "mood-loop",
+    "vertical-reel"
+  ]
+}
